@@ -12,18 +12,18 @@ To get more info about a particular command, type vc/help <command>.
 * defaultlimit
 * disable
 * enable
-* help
+* help (Can be used by anyone)
 * inheritpermissions
-* invite
-* kick
-* limit/lock
+* invite (Can be used by anyone)
+* kick (Can be used by anyone)
+* limit/lock (Can be used by anyone)
 * listroles
 * prefix
-* private
+* private (Can be used by anyone)
 * servercheck
 * template
 * togglepossition
-* transfer
+* transfer (Can be used by anyone)
 
 ## **Patreon/selfhosted** commands:
 
