@@ -5,16 +5,16 @@
 * [dcnf](https://github.com/gregzaal/Auto-Voice-Channels/wiki/dcnf)
 * [defaultlimit](https://github.com/gregzaal/Auto-Voice-Channels/wiki/defaultlimit)
 * [disable](https://github.com/gregzaal/Auto-Voice-Channels/wiki/disable)
-* enable
-* help
-* inheritpermissions
-* invite
-* kick
-* limit/lock
-* listroles
-* prefix
-* private
-* servercheck
-* template
-* togglepossition
-* transfer
+* [enable](https://github.com/gregzaal/Auto-Voice-Channels/wiki/enable)
+* [help](https://github.com/gregzaal/Auto-Voice-Channels/wiki/help)
+* [inheritpermissions](https://github.com/gregzaal/Auto-Voice-Channels/wiki/inheritpermissions)
+* [invite](https://github.com/gregzaal/Auto-Voice-Channels/wiki/invite )
+* [invite](https://github.com/gregzaal/Auto-Voice-Channels/wiki/invite )
+* [limit/lock](https://github.com/gregzaal/Auto-Voice-Channels/wiki/limit/lock)
+* [listroles](https://github.com/gregzaal/Auto-Voice-Channels/wiki/listroles)
+* [prefix](https://github.com/gregzaal/Auto-Voice-Channels/wiki/prefix)
+* [private](https://github.com/gregzaal/Auto-Voice-Channels/wiki/private)
+* [servercheck](https://github.com/gregzaal/Auto-Voice-Channels/wiki/servercheck)
+* [template](https://github.com/gregzaal/Auto-Voice-Channels/wiki/template)
+* [togglepossition](https://github.com/gregzaal/Auto-Voice-Channels/wiki/togglepossition)
+* [transfer](https://github.com/gregzaal/Auto-Voice-Channels/wiki/transfer)
