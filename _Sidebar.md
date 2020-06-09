@@ -1,5 +1,37 @@
 * [Home](Home.md)
 * [Quickstart](Quickstart.md)
 * [Commands](Commands.md)
-  * Command 1
+  * Non-patreon
+    * alias
+    * allyourbase
+    * channelinfo
+    * create
+    * dcnf
+    * defaultlimit
+    * disable
+    * enable
+    * help
+    * inheritpermissions
+    * invite
+    * kick
+    * limit/lock
+    * listroles
+    * prefix
+    * private
+    * servercheck
+    * template
+    * togglepossition
+    * transfer
+  * Patreon/Selfhosted
+    * bitrate
+    * general
+    * logging
+    * name
+    * nick
+    * rename
+    * restrict
+    * showtextchannelsto
+    * textchannelname
+    * textchannels
+    * uniquenames
 
