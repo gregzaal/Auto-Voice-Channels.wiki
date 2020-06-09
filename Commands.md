@@ -1,4 +1,5 @@
-The prefix for all commands is vc/, e.g. vc/create. You can also mention me instead, like @Voice Master create.
+# General
+The prefix for all commands is vc/, e.g. vc/create, you can also mention me instead, like @Voice Master create.
 
 To get more info about a particular command, type vc/help <command>.
 
