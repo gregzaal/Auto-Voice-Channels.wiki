@@ -2,7 +2,7 @@
 * [allyourbase](https://github.com/gregzaal/Auto-Voice-Channels/wiki/allyourbase)
 * [channelinfo](https://github.com/gregzaal/Auto-Voice-Channels/wiki/channelinfo)
 * [create](https://github.com/gregzaal/Auto-Voice-Channels/wiki/create)
-* dcnf
+* [dcnf](https://github.com/gregzaal/Auto-Voice-Channels/wiki/dcnf)
 * defaultlimit
 * disable
 * enable
