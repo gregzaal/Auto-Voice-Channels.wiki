@@ -2,7 +2,7 @@
 * [Quickstart](https://github.com/gregzaal/Auto-Voice-Channels/wiki/Quickstart)
 * [Commands](https://github.com/gregzaal/Auto-Voice-Channels/wiki/Commands)
   * Non-patreon
-    * alias
+    * [Alias](https://github.com/gregzaal/Auto-Voice-Channels/wiki/alias)
     * allyourbase
     * channelinfo
     * create
