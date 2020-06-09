@@ -1,0 +1,11 @@
+* bitrate
+* general
+* logging
+* name
+* nick
+* rename
+* restrict
+* showtextchannelsto
+* textchannelname
+* textchannels
+* uniquenames
