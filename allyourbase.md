@@ -5,6 +5,6 @@ As an admin you can already use all creator-only commands even if you're not act
 
 Use `vc/transfer @USER` if you want to assign someone else as the creator.
 # Usage
-vc/allyourbase
+`vc/allyourbase`
 # Example
-vc/allyourbase
+`vc/allyourbase`
