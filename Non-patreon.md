@@ -3,8 +3,8 @@
 * [channelinfo](https://github.com/gregzaal/Auto-Voice-Channels/wiki/channelinfo)
 * [create](https://github.com/gregzaal/Auto-Voice-Channels/wiki/create)
 * [dcnf](https://github.com/gregzaal/Auto-Voice-Channels/wiki/dcnf)
-* defaultlimit
-* disable
+* [defaultlimit](https://github.com/gregzaal/Auto-Voice-Channels/wiki/defaultlimit)
+* [disable](https://github.com/gregzaal/Auto-Voice-Channels/wiki/disable)
 * enable
 * help
 * inheritpermissions
