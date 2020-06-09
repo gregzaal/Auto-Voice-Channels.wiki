@@ -1,5 +1,5 @@
 * [alias](https://github.com/gregzaal/Auto-Voice-Channels/wiki/alias)
-* allyourbase
+* [allyourbase](https://github.com/gregzaal/Auto-Voice-Channels/wiki/allyourbase)
 * channelinfo
 * create
 * dcnf
