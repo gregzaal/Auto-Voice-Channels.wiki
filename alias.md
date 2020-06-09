@@ -5,10 +5,10 @@ Change the displayed name for a certain game if, for example it's too long to fi
 
 Use `vc/aliases` to list all existing aliases, and `vc/removealias` to delete one.
 # Usage
-vc/alias `GAME_NAME` >> `NEW NAME`
+`vc/alias GAME_NAME >> NEW NAME`
 # Examples
-vc/alias Call of Duty®: Modern Warfare® >> CoD®️ MW
+`vc/alias Call of Duty®: Modern Warfare® >> CoD®️ MW`
 
-vc/alias Call of Duty: Modern Warfare >> :parachute:
+`vc/alias Call of Duty: Modern Warfare >> :parachute:`
 
-vc/alias The Elder Scrolls V: Skyrim >> Skyrim
+`vc/alias The Elder Scrolls V: Skyrim >> Skyrim`
