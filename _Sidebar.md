@@ -1,6 +1,6 @@
-* [Home](Home.md)
-* [Quickstart](Quickstart.md)
-* [Commands](Commands.md)
+* [Home](https://github.com/gregzaal/Auto-Voice-Channels/wiki)
+* [Quickstart](https://github.com/gregzaal/Auto-Voice-Channels/wiki/Quickstart)
+* [Commands](https://github.com/gregzaal/Auto-Voice-Channels/wiki/Commands)
   * Non-patreon
     * alias
     * allyourbase
