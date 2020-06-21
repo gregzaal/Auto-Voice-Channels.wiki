@@ -9,7 +9,6 @@
 * [help](https://github.com/gregzaal/Auto-Voice-Channels/wiki/help)
 * [inheritpermissions](https://github.com/gregzaal/Auto-Voice-Channels/wiki/inheritpermissions)
 * [invite](https://github.com/gregzaal/Auto-Voice-Channels/wiki/invite )
-* [invite](https://github.com/gregzaal/Auto-Voice-Channels/wiki/invite )
 * [limit/lock](https://github.com/gregzaal/Auto-Voice-Channels/wiki/limit/lock)
 * [listroles](https://github.com/gregzaal/Auto-Voice-Channels/wiki/listroles)
 * [prefix](https://github.com/gregzaal/Auto-Voice-Channels/wiki/prefix)
