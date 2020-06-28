@@ -10,5 +10,5 @@ There is an official free public bot available, though it is currently very unst
 # Quick Help
 
 1. [List of commands](https://github.com/gregzaal/Auto-Voice-Channels/wiki/Commands)
-2. [Channel name template options + examples](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/template) (todo)
+2. [Channel name template options + examples](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/template)
 3. [Frequently asked questions](#) (todo)
