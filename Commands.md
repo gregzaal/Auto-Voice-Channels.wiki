@@ -42,7 +42,7 @@ If you want to do this permanently for all secondaries created by the same prima
 
 Below is a list of all commands grouped by Setup commands and Usage commands.
 
-If you are using the free public bot, "💳" indicates that the command can only be used by Gold [patrons](https://patreon.com/pixaal).
+If you are using the free public bot, "💳" indicates that the command can only be used by Gold [patrons](https://patreon.com/pixaal). If you're hosting your own bot, all commands can be used.
 
 ## Setup Commands
 
