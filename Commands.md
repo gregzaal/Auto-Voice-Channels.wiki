@@ -30,7 +30,7 @@ Make your voice channel private, preventing anyone from joining you directly.
 Creates a "⇩ Join (username)" channel above you so people can request to join you. When someone joins that channel, the bot will send you a message asking you to approve/deny/block their request.
 
 
-## [vc/lock](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/lock) or [vc/limit](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/limit)
+## [vc/lock](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/limit) or [vc/limit](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/limit)
 Lock or set the user limit of your channel to prevent any more people from being able to join.
 
 These two are actually the same command and function the same way. If you do not add a number at the end (e.g. running `vc/lock`), it will set the user limit to the current number of users in the channel. If you do add a number (e.g. `vc/limit 5`), it will set the limit to that number.
@@ -89,7 +89,7 @@ Commands that modify a voice channel usually require you to be the creator of th
 * [help](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/help) - Show info on how to use the bot.
 * [invite](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/invite) - Gives you a link to invite the bot to a new server.
 * [kick](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/kick) - Initiate a votekick to remove someone from your channel.
-* [limit](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/limit)/[lock](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/lock) - Set the user limit of your channel.
+* [limit](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/limit)/[lock](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/limit) - Set the user limit of your channel.
 * [name](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/name)💳 - Rename your voice channel (supports all template options).
 * [nick](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/nick)💳 - Change how your name is shown in the channel name.
 * [patreon](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/patreon) - Gives you a link to the support the bot developers.
@@ -99,4 +99,4 @@ Commands that modify a voice channel usually require you to be the creator of th
 * [rename](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/rename)💳 - (admin only) Like [vc/name](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/name), but you can rename someone else's channel.
 * [source](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/source) - Get a link to the source code of the bot.
 * [transfer](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/transfer) - Give ownership of your channel to someone else.
-* [unlimit](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/unlimit)/[unlock](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/unlock) - Remove the user limit of your channel.
+* [unlimit](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/unlimit)/[unlock](https://github.com/gregzaal/Auto-Voice-Channels/wiki/command/unlimit) - Remove the user limit of your channel.
